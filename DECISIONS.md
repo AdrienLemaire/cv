@@ -60,9 +60,15 @@ challenge freely).
 
 ## Header
 
-- Headline **"Founding CTO · MedTech SaaS & AI"** (U✓ 10-25 20:41). History:
+- Headline **"CTO · Product & Agentic Engineering"** (U✓ 12-02). Reverses
+  "Founding CTO · MedTech SaaS & AI" (U✓ 10-25): it fitted the current job
+  only; the user works beyond MedTech and positions as owner of business,
+  product and engineering and as an agentic systems engineer. "CTO" kept for
+  the CTO and fractional-CTO search (U 11-13). History:
   "CTO & Co-founder · Full-stack Engineer" → "CTO · AI & Data Products" →
-  current. A longer "Regulated B2B SaaS (MedTech) · AI-native engineering"
+  "Founding CTO · MedTech SaaS & AI" → current.
+- Availability (freelance, web projects) stays off the CV (U 12-02).
+- Pattelog is not on the CV for now (U 12-02). A longer "Regulated B2B SaaS (MedTech) · AI-native engineering"
   was "too long" (U).
 - The headline is the CV's own text; it does not have to match LinkedIn
   (U 10-25 correction).
@@ -72,7 +78,15 @@ challenge freely).
 
 ## Summary
 
-- Current (U 10-26): "Trilingual CTO and full-stack engineer…, 9 of them as
+- Current (U✓ 12-02): "Trilingual CTO and full-stack engineer: 16 years of
+  experience, 9 as head of engineering, 11 in Japan. Co-founded Made In
+  Tracker after 6 years as CTO of YAOYA; owns business, product and
+  engineering." The business/product claim is scoped to Made In Tracker
+  (roadmaps, pricing, customers, fundraising, budget; U 10-30); at YAOYA the
+  user left market research and sales to other teams (U 10-31). "Not
+  prompt-and-pray" is shown by the SILV'MARK bullet's mechanism, not stated
+  (cut from the summary for page 1).
+- Previous (U 10-26): "Trilingual CTO and full-stack engineer…, 9 of them as
   head of engineering ("Head of Engineering" keyword) and 11 in Japan (not
   12). Co-founded the MedTech SaaS Made In Tracker after 6 years as CTO of
   YAOYA."
@@ -102,8 +116,15 @@ challenge freely).
 - **Team size lives in the last bullet**, with how the team was built (CTF
   hiring, coaching 12+). Small team size is the CV's weakest point for human
   readers (agents 10-25), so don't promote it to a header line.
-- 5 bullets maximum (U 10-25): MD Atlas, security (RLS), EasyUDI + R&D pilots,
-  funding, team.
+- 5 bullets maximum (U 10-25): MD Atlas, SILV'MARK (multi-agent delivery),
+  EasyUDI + R&D pilots, funding, team. The security (RLS) bullet was cut for
+  SILV'MARK (C 12-02, page 1 budget); "row-level security" stays in Domain
+  skills.
+- SILV'MARK for Tibois may be named (U 12-02). The agentic bullet states the
+  mechanism, no numbers (U 12-02): client-validated specs, tests first by a
+  separate agent, independent code and security review, across repos and
+  machines. The setup dates from 2026-11: never imply MD Atlas was built
+  with it.
 - MD Atlas metrics are the user's own figures and must stay exact:
   - **110,000+ users**, in the MD Atlas bullet (U 10-26, consistent with
     other Made In Tracker documents). Never add "monthly"
@@ -149,6 +170,8 @@ challenge freely).
 
 ## Skills, certifications, recommendations, other sections
 
+- Leadership row (C 12-02): "engineering management, product roadmap,
+  pricing, hiring, budget, fundraising" (coaching lives in the team bullet).
 - Skills rows: Leadership (one line), Domain (EU MDR, UDI/EUDAMED, GS1, GDPR,
   traceability, row-level security), Stack, Data & AI, Infrastructure,
   Practices (U✓ 10-25). Practices stays separate from Leadership (C:
